@@ -31,9 +31,11 @@ const SKILLS=[
 ];
 /* url = live site (optional), repo = source (optional),
    video = walkthrough mp4 with poster = its still (optional), note = PDF write-up (optional),
-   short = name on the town's buttons when the full name is long */
+   short = name on the town's buttons when the full name is long, sites = more live sites {t,u} */
 const PROJECTS=[
-  {name:'VIX',stack:['Java','Spring Boot','FastAPI','Kafka','React','PostgreSQL'],url:'https://help.vix-system.com',
+  {name:'VIX',stack:['Java','Spring Boot','FastAPI','Kafka','React','PostgreSQL'],url:'https://vix-system.com',
+    sites:[{t:'Help centre',u:'https://help.vix-system.com'},{t:'Scan page',u:'https://qr.vix-system.com'},{t:'Brand dashboard',u:'https://app.vix-system.com'},
+      {t:'Support desk',u:'https://support.vix-system.com'},{t:'Admin',u:'https://admin.vix-system.com'},{t:'HQ',u:'https://hq.vix-system.com'}],
     video:'assets/work/vix.mp4',poster:'assets/work/vix.jpg',note:'assets/work/vix-note.pdf',
     blurb:'Product authentication for brands: a unique QR code on every product, a public page that tells the buyer whether it is genuine, and alerts when a code behaves like a copy. Sole engineer for a friend’s business: 11 services, 5 web apps, live since December 2026.',
     blurb_id:'Autentikasi produk untuk brand: QR code unik di setiap produk, halaman publik yang memberi tahu pembeli apakah produknya asli, dan peringatan saat sebuah kode terlihat seperti tiruan. Satu-satunya engineer untuk bisnis seorang teman: 11 layanan, 5 aplikasi web, live sejak Desember 2026.'},
@@ -206,7 +208,8 @@ const ID={
     /* plain view */
     '← Back to the town':'← Kembali ke kota','Enter the town →':'Masuk ke kota →','Send a message':'Kirim pesan',
     'Experience':'Pengalaman','Projects':'Project','Skills':'Keahlian','Education':'Pendidikan','Off the clock':'Di luar jam kerja',
-    'Visit':'Kunjungi','Source':'Kode sumber','Write-up (PDF)':'Catatan (PDF)','{name} walkthrough':'Walkthrough {name}','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
+    'Visit':'Kunjungi','Source':'Kode sumber','Write-up (PDF)':'Catatan (PDF)','{name} walkthrough':'Walkthrough {name}','{name} note':'Catatan {name}',
+    'Help centre':'Pusat bantuan','Scan page':'Halaman scan','Brand dashboard':'Dashboard brand','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
   }
 };
 /* English for the few keys that are not their own wording */

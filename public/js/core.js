@@ -51,6 +51,7 @@ function build(){
   }
   DL.projects.links=PROJECTS.filter(p=>p.url&&p.url!==C.site).map(p=>({t:p.short||p.name,u:p.url}))
     .concat(PROJECTS.filter(p=>p.video).map(p=>({t:s('{name} walkthrough',{name:p.short||p.name}),u:p.video})))
+    .concat(PROJECTS.filter(p=>p.note).map(p=>({t:s('{name} note',{name:p.short||p.name}),u:p.note})))
     .concat([{t:s('More on GitHub'),u:C.github}]);
 }
 
