@@ -48,6 +48,7 @@ const PROJECTS=[
     blurb:'A community platform for Indonesians at home and abroad: mentorship, events, articles and diaspora chapters. Moved off an AI app builder onto my own API: 93 endpoints, 35 tests, four containers behind one gateway.',
     blurb_id:'Platform komunitas untuk orang Indonesia di dalam dan luar negeri: mentorship, acara, artikel, dan chapter diaspora. Dipindahkan dari AI app builder ke API saya sendiri: 93 endpoint, 35 tes, empat container di balik satu gateway.'},
   {name:'UGKS Limousine',stack:['Java','Spring Boot','Kafka','Redis','PostgreSQL','React'],url:'https://limo.tolie.space',
+    video:'assets/work/limo.mp4',poster:'assets/work/limo.jpg',note:'assets/work/limo-note.pdf',short:'UGKS',
     sites:[{t:'Admin demo',u:'https://limo-admin.tolie.space'}],
     blurb:'Booking platform for a Singapore limousine company, built for UGKS Limousine Pte Ltd in 2024: three Spring Boot services (accounts, trips, payments) with Kafka and Redis, a customer site, an admin dashboard and mobile apps. Rebuilt in 2027 as a working demo with prices in 8 countries, promo codes, chat and points; the demo logins are on the login pages.',
     blurb_id:'Platform pemesanan untuk perusahaan limusin di Singapura, dibuat untuk UGKS Limousine Pte Ltd pada 2024: tiga layanan Spring Boot (akun, perjalanan, pembayaran) dengan Kafka dan Redis, situs pelanggan, dashboard admin, dan aplikasi mobile. Dibangun ulang pada 2027 sebagai demo yang berfungsi dengan harga di 8 negara, kode promo, chat, dan poin; akun demo ada di halaman login.'},
