@@ -22,12 +22,14 @@ const section=(id,title,kids)=>el('section',{id:'sec-'+id},[
   el('h2',null,[document.createTextNode(s(title)),el('a',{href:'#'+id,cls:'pv-anchor','aria-label':s('Link to this section'),text:'#'})])
 ].concat(kids));
 const tags=list=>el('p',{cls:'pv-tags'},list.map(x=>el('span',{text:x})));
+/* full address, so a printed résumé shows a usable link for files on this site */
+const abs=u=>new URL(u,location.href).href;
 const bare=u=>u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'');
 function date(d){const t=new Date(d);return isNaN(t)?'':t.toLocaleDateString(W.lang()==='id'?'id-ID':'en-GB',{day:'numeric',month:'short',year:'numeric'});}
 
 function build(){
   const links=[link('LinkedIn',C.linkedin),link('GitHub',C.github),link('Blog',C.blog),link('Lab',C.lab)];
-  if(C.cv)links.push(link(s('Download CV'),C.cv));
+  if(C.cv)links.push(link(s('Download CV'),abs(C.cv)));
   links.push(el('button',{type:'button','data-modal':'form',text:s('Send a message')}));
 
   const jobs=CAREER.length
@@ -35,8 +37,9 @@ function build(){
     :el('p',null,[document.createTextNode(DL.career.pages.join(' ')+' '),link('LinkedIn →',C.linkedin)]);
 
   const projects=el('ul',{cls:'pv-proj'},PROJECTS.map(p=>el('li',null,[
+    p.video?el('video',{src:p.video,poster:p.poster||'',controls:'',preload:'none',playsinline:'',cls:'pv-video','aria-label':s('{name} walkthrough',{name:p.name})}):null,
     el('h3',{text:p.name}),el('p',{text:loc(p,'blurb')}),tags(p.stack),
-    el('p',{cls:'pv-plinks'},[p.url?link(s('Visit'),p.url):null,p.repo?link(s('Source'),p.repo):null])
+    el('p',{cls:'pv-plinks'},[p.url?link(s('Visit'),p.url):null,p.repo?link(s('Source'),p.repo):null,p.note?link(s('Write-up (PDF)'),abs(p.note)):null])
   ])));
 
   const posts=W.posts();

@@ -15,7 +15,7 @@ const C={
   linkedin:'https://www.linkedin.com/in/christianto-lie',
   blog:'https://blog.tolie.space', lab:'https://lab.tolie.space',
   feed:'https://blog.tolie.space/feed.xml',   // latest posts on the writing desk and in the plain view; '' turns it off (see README)
-  cv:''            // e.g. 'assets/christianto-lie-cv.pdf' — the CV links appear once this is set
+  cv:'assets/christianto-lie-resume.pdf'   // '' hides the CV links
 };
 /* Work history. Leave empty to point people at LinkedIn instead.
    {role:'Senior Software Engineer',company:'Acme',period:'2023 to now',period_id:'2023 sampai sekarang',note:'One line on what you did.',note_id:'Satu kalimat.'} */
@@ -29,17 +29,28 @@ const SKILLS=[
   {area:'DevOps',items:['Docker','Linux','Nginx','Jenkins','GitHub Actions']},
   {area:'Testing',items:['JUnit','Jest','Cypress','SonarQube']}
 ];
-/* url = live site (optional), repo = source (optional) */
+/* url = live site (optional), repo = source (optional),
+   video = walkthrough mp4 with poster = its still (optional), note = PDF write-up (optional),
+   short = name on the town's buttons when the full name is long */
 const PROJECTS=[
+  {name:'VIX',stack:['Java','Spring Boot','FastAPI','Kafka','React','PostgreSQL'],url:'https://help.vix-system.com',
+    video:'assets/work/vix.mp4',poster:'assets/work/vix.jpg',note:'assets/work/vix-note.pdf',
+    blurb:'Product authentication for brands: a unique QR code on every product, a public page that tells the buyer whether it is genuine, and alerts when a code behaves like a copy. Sole engineer for a friend’s business: 11 services, 5 web apps, live since December 2026.',
+    blurb_id:'Autentikasi produk untuk brand: QR code unik di setiap produk, halaman publik yang memberi tahu pembeli apakah produknya asli, dan peringatan saat sebuah kode terlihat seperti tiruan. Satu-satunya engineer untuk bisnis seorang teman: 11 layanan, 5 aplikasi web, live sejak Desember 2026.'},
+  {name:'FOODWISE',stack:['React','FastAPI','PostgreSQL','AI agent'],url:'https://foodwise-murex.vercel.app',repo:C.github+'/foodwise',
+    video:'assets/work/foodwise.mp4',poster:'assets/work/foodwise.jpg',note:'assets/work/foodwise-note.pdf',
+    blurb:'First place at a James Cook University Singapore hackathon. A household food app with photo and receipt scan, AI recipes, and an agent that plans the week around what expires first; every proposal waits for a person to approve it.',
+    blurb_id:'Juara pertama hackathon James Cook University Singapore. Aplikasi makanan rumah tangga dengan pindai foto dan struk, resep dari AI, dan agent yang merencanakan menu seminggu berdasarkan makanan yang paling cepat kedaluwarsa; setiap usulan menunggu persetujuan orang.'},
+  {name:'Garuda Empowerment Network',short:'GEN',stack:['FastAPI','React','Strapi','Caddy'],url:'https://gen.tolie.space',repo:C.github+'/gen-backend',
+    video:'assets/work/gen.mp4',poster:'assets/work/gen.jpg',note:'assets/work/gen-note.pdf',
+    blurb:'A community platform for Indonesians at home and abroad: mentorship, events, articles and diaspora chapters. Moved off an AI app builder onto my own API: 93 endpoints, 35 tests, four containers behind one gateway.',
+    blurb_id:'Platform komunitas untuk orang Indonesia di dalam dan luar negeri: mentorship, acara, artikel, dan chapter diaspora. Dipindahkan dari AI app builder ke API saya sendiri: 93 endpoint, 35 tes, empat container di balik satu gateway.'},
   {name:'tolie.space Lab',stack:['React','Flask','PostgreSQL','Docker'],url:C.lab,repo:C.github+'/tolie-lab',
     blurb:'A learn-to-code platform: free courses with Python exercises that run in the browser, quizzes, progress tracking and verifiable certificates, in Indonesian and English.',
     blurb_id:'Platform belajar coding: kursus gratis dengan latihan Python yang berjalan di browser, kuis, pelacakan kemajuan, dan sertifikat yang bisa diverifikasi, dalam bahasa Indonesia dan Inggris.'},
   {name:'tolie.space notes',stack:['React','Flask','PostgreSQL','Docker'],url:C.blog,repo:C.github+'/tolie-blog',
     blurb:'The blog behind this town. A React frontend, a Flask API and PostgreSQL, self-hosted with Docker Compose.',
     blurb_id:'Blog di balik kota ini. Frontend React, API Flask, dan PostgreSQL, di-host sendiri dengan Docker Compose.'},
-  {name:'FOODWISE',stack:['React','FastAPI','PostgreSQL'],url:'https://foodwise-murex.vercel.app',repo:C.github+'/foodwise',
-    blurb:'A household food management app: track what’s in the kitchen, plan meals and cut waste, with photo scan and AI recipe ideas.',
-    blurb_id:'Aplikasi pengelolaan makanan rumah tangga: catat isi dapur, rencanakan menu, dan kurangi makanan terbuang, dengan pindai foto dan ide resep dari AI.'},
   {name:'Commerce API suite',stack:['Java'],repo:C.github+'/payment-api',
     blurb:'Four Java services covering payments, promo codes, e-vouchers and the store.',
     blurb_id:'Empat layanan Java untuk pembayaran, kode promo, e-voucher, dan toko.'},
@@ -195,7 +206,7 @@ const ID={
     /* plain view */
     '← Back to the town':'← Kembali ke kota','Enter the town →':'Masuk ke kota →','Send a message':'Kirim pesan',
     'Experience':'Pengalaman','Projects':'Project','Skills':'Keahlian','Education':'Pendidikan','Off the clock':'Di luar jam kerja',
-    'Visit':'Kunjungi','Source':'Kode sumber','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
+    'Visit':'Kunjungi','Source':'Kode sumber','Write-up (PDF)':'Catatan (PDF)','{name} walkthrough':'Walkthrough {name}','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
   }
 };
 /* English for the few keys that are not their own wording */

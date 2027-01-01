@@ -118,7 +118,8 @@ body.play.touch #joy,body.play.touch #act{display:block}
 .pv-jobs li+li{margin-top:16px}
 .pv-proj{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
 .pv-proj li{display:flex;flex-direction:column;padding:14px 16px;background:#fff;border:2px solid rgba(90,59,46,.3);border-radius:14px}
-.pv-proj .pv-plinks{margin-top:auto;padding-top:10px;display:flex;gap:16px;font-size:15px}
+.pv-proj .pv-plinks{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}
+.pv-video{display:block;width:100%;aspect-ratio:16/10;margin-bottom:10px;background:#1b2a48;border-radius:8px}
 .pv-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px!important}
 .pv-tags span{padding:1px 10px;background:#f3e3c4;border:1px solid rgba(90,59,46,.25);border-radius:999px;font-size:13px}
 .pv dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:10px 18px}
@@ -164,7 +165,7 @@ body>*:not(#plain){display:none!important}
 .pv .pv-sum{margin-bottom:8px}
 .pv dd{min-width:0}
 .pv dl{gap:5px 16px}
-.pv-top,.pv footer,.pv-links button,.pv-anchor{display:none!important}
+.pv-top,.pv footer,.pv-links button,.pv-anchor,.pv-video{display:none!important}
 .pv-print{display:block;color:#444}
 .pv-head{margin-top:0}
 .pv-head img{width:64px;height:64px}

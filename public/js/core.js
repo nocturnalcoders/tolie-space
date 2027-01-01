@@ -49,7 +49,9 @@ function build(){
     DL.blogDesk.pages.push(s('Latest on the blog: {list}.',{list:posts.map(p=>'“'+p.t+'”').join(', ')}));
     DL.blogDesk.links=posts.map(p=>({t:cut(p.t),u:p.u})).concat(DL.blogDesk.links);
   }
-  DL.projects.links=PROJECTS.filter(p=>p.url&&p.url!==C.site).map(p=>({t:p.name,u:p.url})).concat([{t:s('More on GitHub'),u:C.github}]);
+  DL.projects.links=PROJECTS.filter(p=>p.url&&p.url!==C.site).map(p=>({t:p.short||p.name,u:p.url}))
+    .concat(PROJECTS.filter(p=>p.video).map(p=>({t:s('{name} walkthrough',{name:p.short||p.name}),u:p.video})))
+    .concat([{t:s('More on GitHub'),u:C.github}]);
 }
 
 /* static markup: data-i18n (text), data-i18n-aria (aria-label), data-i18n-title (title).
