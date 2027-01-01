@@ -39,7 +39,7 @@ const PROJECTS=[
     video:'assets/work/vix.mp4',poster:'assets/work/vix.jpg',note:'assets/work/vix-note.pdf',
     blurb:'Product authentication for brands: a unique QR code on every product, a public page that tells the buyer whether it is genuine, and alerts when a code behaves like a copy. Sole engineer for a friend’s business: 11 services, 5 web apps, live since December 2026.',
     blurb_id:'Autentikasi produk untuk brand: QR code unik di setiap produk, halaman publik yang memberi tahu pembeli apakah produknya asli, dan peringatan saat sebuah kode terlihat seperti tiruan. Satu-satunya engineer untuk bisnis seorang teman: 11 layanan, 5 aplikasi web, live sejak Desember 2026.'},
-  {name:'FOODWISE',stack:['React','FastAPI','PostgreSQL','AI agent'],url:'https://foodwise-murex.vercel.app',repo:C.github+'/foodwise',
+  {name:'FOODWISE',stack:['React','FastAPI','PostgreSQL','AI agent'],url:'https://foodwise-fe.tolie.space',repo:C.github+'/foodwise',
     video:'assets/work/foodwise.mp4',poster:'assets/work/foodwise.jpg',note:'assets/work/foodwise-note.pdf',
     blurb:'First place at a James Cook University Singapore hackathon. A household food app with photo and receipt scan, AI recipes, and an agent that plans the week around what expires first; every proposal waits for a person to approve it.',
     blurb_id:'Juara pertama hackathon James Cook University Singapore. Aplikasi makanan rumah tangga dengan pindai foto dan struk, resep dari AI, dan agent yang merencanakan menu seminggu berdasarkan makanan yang paling cepat kedaluwarsa; setiap usulan menunggu persetujuan orang.'},
@@ -47,9 +47,10 @@ const PROJECTS=[
     video:'assets/work/gen.mp4',poster:'assets/work/gen.jpg',note:'assets/work/gen-note.pdf',
     blurb:'A community platform for Indonesians at home and abroad: mentorship, events, articles and diaspora chapters. Moved off an AI app builder onto my own API: 93 endpoints, 35 tests, four containers behind one gateway.',
     blurb_id:'Platform komunitas untuk orang Indonesia di dalam dan luar negeri: mentorship, acara, artikel, dan chapter diaspora. Dipindahkan dari AI app builder ke API saya sendiri: 93 endpoint, 35 tes, empat container di balik satu gateway.'},
-  {name:'UGKS Limousine',stack:['React','Node.js','Socket.IO','Capacitor','PayPal','PayNow'],url:'https://www.ugkslimousine.com',
-    blurb:'Booking and dispatch platform for a Singapore limousine and tour company: airport pickups that follow the flight, point to point, hourly charters and tours in 8 countries, a fixed price per car, live driver tracking and trip PINs, loyalty points, and payment by PayPal or PayNow, in English, Chinese, Japanese and Korean. Built end to end, from the first version in 2024 (Java services, React Native apps) to today’s rebuild.',
-    blurb_id:'Platform pemesanan dan dispatch untuk perusahaan limusin dan tur di Singapura: jemput bandara yang mengikuti jadwal pesawat, antar titik ke titik, sewa per jam, dan tur di 8 negara, harga tetap per mobil, pelacakan driver secara langsung dan PIN perjalanan, poin loyalitas, serta pembayaran lewat PayPal atau PayNow, dalam bahasa Inggris, Mandarin, Jepang, dan Korea. Dibangun dari ujung ke ujung, dari versi pertama di 2024 (layanan Java, aplikasi React Native) sampai versi baru hari ini.'},
+  {name:'UGKS Limousine',stack:['Java','Spring Boot','Kafka','Redis','PostgreSQL','React'],url:'https://limo.tolie.space',
+    sites:[{t:'Admin demo',u:'https://limo-admin.tolie.space'}],
+    blurb:'Booking platform for a Singapore limousine company, built for UGKS Limousine Pte Ltd in 2024: three Spring Boot services (accounts, trips, payments) with Kafka and Redis, a customer site, an admin dashboard and mobile apps. Rebuilt in 2027 as a working demo with prices in 8 countries, promo codes, chat and points; the demo logins are on the login pages.',
+    blurb_id:'Platform pemesanan untuk perusahaan limusin di Singapura, dibuat untuk UGKS Limousine Pte Ltd pada 2024: tiga layanan Spring Boot (akun, perjalanan, pembayaran) dengan Kafka dan Redis, situs pelanggan, dashboard admin, dan aplikasi mobile. Dibangun ulang pada 2027 sebagai demo yang berfungsi dengan harga di 8 negara, kode promo, chat, dan poin; akun demo ada di halaman login.'},
   {name:'tolie.space Lab',stack:['React','Flask','PostgreSQL','Docker'],url:C.lab,repo:C.github+'/tolie-lab',
     blurb:'A learn-to-code platform: free courses with Python exercises that run in the browser, quizzes, progress tracking and verifiable certificates, in Indonesian and English.',
     blurb_id:'Platform belajar coding: kursus gratis dengan latihan Python yang berjalan di browser, kuis, pelacakan kemajuan, dan sertifikat yang bisa diverifikasi, dalam bahasa Indonesia dan Inggris.'},
@@ -212,7 +213,7 @@ const ID={
     '← Back to the town':'← Kembali ke kota','Enter the town →':'Masuk ke kota →','Send a message':'Kirim pesan',
     'Experience':'Pengalaman','Projects':'Project','Skills':'Keahlian','Education':'Pendidikan','Off the clock':'Di luar jam kerja',
     'Visit':'Kunjungi','Source':'Kode sumber','Write-up (PDF)':'Catatan (PDF)','{name} walkthrough':'Walkthrough {name}','{name} note':'Catatan {name}',
-    'Help centre':'Pusat bantuan','Scan page':'Halaman scan','Brand dashboard':'Dashboard brand','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
+    'Help centre':'Pusat bantuan','Admin demo':'Demo admin','Scan page':'Halaman scan','Brand dashboard':'Dashboard brand','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
   }
 };
 /* English for the few keys that are not their own wording */
