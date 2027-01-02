@@ -163,7 +163,8 @@ const INT={
     {t:'plant',x:10.7,y:5.8,w:1,h:1.2,col:[.1,.5,.8,.7]},
     {t:'plant',x:.7,y:7,w:1,h:1.2,col:[.1,.5,.8,.7]},
     {t:'diploma',x:7.15,y:.65,w:1.2,h:1.1,dlg:'edu'},
-    {t:'cardtable',x:8.9,y:6.2,w:1.5,h:1.3,dlg:'card',col:[0,.4,1.5,.9]}]},
+    {t:'cardtable',x:8.9,y:6.2,w:1.5,h:1.3,dlg:'card',col:[0,.4,1.5,.9]},
+    {t:'putri',x:4.1,y:3.9,w:1,h:1.3,dlg:'putri',col:[.05,.95,.9,.35]}]},
   work:{w:15,h:10,floor:'#bfa07a',wall:'#dfe5ee',obj:[
     {t:'window',x:1.2,y:.5,w:2,h:2},{t:'window',x:11,y:.5,w:2,h:2},
     {t:'board',x:5.2,y:.5,w:4.6,h:1.8,dlg:'board'},
@@ -731,6 +732,28 @@ function drawMap(){
   ctx.restore();
 }
 const KF={shirt:'#2d5fa8',shirtS:'#234a85',hair:'#1f1a22',hairD:'#141018',hairL:'#3a3040',short:'#a8324a'};
+/* Putri Ayu Astari, tolie's fiancée: the same chibi with long hair, glasses and a dress */
+const KP={shirt:'#e9a0b0',shirtS:'#d4849a',short:'#e9a0b0',hair:'#3f2415',hairD:'#2c180d',hairL:'#74462a',shoe:'#8a3a4e'};
+function drawPutri(c,x,y,t){
+  const bob=Math.sin(t*2+.8)*-.7;
+  c.save();c.translate(x,y+bob);
+  /* long hair behind the body */
+  c.beginPath();c.moveTo(-12.6,-34);c.bezierCurveTo(-15.6,-24,-14.6,-17,-11.4,-13.2);c.quadraticCurveTo(0,-10.6,11.4,-13.2);c.bezierCurveTo(14.6,-17,15.6,-24,12.6,-34);c.closePath();
+  fs(c,KP.hair,K.ol,1.3);
+  c.restore();
+  const sv={};for(const k in KP){sv[k]=K[k];K[k]=KP[k];}drawChibi(c,x,y,'down',0,false,t+.8);
+  c.save();c.translate(x,y+bob);
+  /* skirt over the shorts */
+  c.beginPath();c.moveTo(-7.6,-17.6);c.lineTo(7.6,-17.6);c.lineTo(10.6,-7.6);c.quadraticCurveTo(0,-5.8,-10.6,-7.6);c.closePath();fs(c,K.shirt,K.ol,1.1);
+  c.strokeStyle='rgba(120,40,60,.28)';c.lineWidth=.9;[-4.6,0,4.6].forEach(px=>{c.beginPath();c.moveTo(px*.7,-16.4);c.lineTo(px,-8);c.stroke();});
+  c.fillStyle=K.shirtS;rrect(c,-7.6,-18.6,15.2,2.2,1);c.fill();
+  /* strands framing the face, over the shoulders */
+  for(let i=-1;i<=1;i+=2){c.beginPath();c.moveTo(i*11.6,-35);c.bezierCurveTo(i*13.8,-28,i*13,-22,i*10.4,-18.4);c.quadraticCurveTo(i*9.2,-23,i*9.6,-30);c.closePath();fs(c,K.hair,K.ol,1.1);}
+  /* hair clip */
+  c.fillStyle='#f4c542';c.strokeStyle=K.ol;c.lineWidth=.9;c.save();c.translate(-7.6,-41.6);c.rotate(-.5);rrect(c,-3,-1.2,6,2.4,1.1);c.fill();c.stroke();c.restore();
+  c.restore();
+  for(const k in sv)K[k]=sv[k];
+}
 function drawFriend(t){const sv={};for(const k in KF){sv[k]=K[k];K[k]=KF[k];}drawChibi(ctx,FRIEND.x,FRIEND.y,'down',0,false,t+1.3);for(const k in sv)K[k]=sv[k];}
 /* the little star above anything not opened yet */
 function drawMark(x,y,t){
@@ -939,6 +962,7 @@ const FUR={
     rrect(c,X,Y+H*.4,W,H*.6,4);fs(c,'#6a6f80','#2a2f3d',1.4);rrect(c,X-3,Y+H*.2,W+6,H*.3,4);fs(c,'#a9b0bd','#2a2f3d',1.4);
     const cols=['#5b9be8','#e85b7a','#6cf09a','#ffd37a','#c9a6ff'];[.1,.3,.5,.7,.9].forEach((f,i)=>flask(c,X+W*f,Y+H*.3,cols[i],G.t,i*2));},
 };
+FUR.putri=(c,o)=>drawPutri(c,(o.x+o.w/2)*T,(o.y+o.h)*T,G.t);
 function renderInterior(){
   const I=INT[G.scene],Wp=I.w*T,Hp=I.h*T,t=G.t;
   const Si=clamp(Math.min(VW/(Wp+56),VH/(Hp+56)),.8,3),ox=(VW/Si-Wp)/2,oy=(VH/Si-Hp)/2;
