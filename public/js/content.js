@@ -47,7 +47,7 @@ const PROJECTS=[
     video:'assets/work/gen.mp4',poster:'assets/work/gen.jpg',note:'assets/work/gen-note.pdf',
     blurb:'A community platform for Indonesians at home and abroad: mentorship, events, articles and diaspora chapters. Moved off an AI app builder onto my own API: 93 endpoints, 35 tests, four containers behind one gateway.',
     blurb_id:'Platform komunitas untuk orang Indonesia di dalam dan luar negeri: mentorship, acara, artikel, dan chapter diaspora. Dipindahkan dari AI app builder ke API saya sendiri: 93 endpoint, 35 tes, empat container di balik satu gateway.'},
-  {name:'UGKS Limousine',stack:['Java','Spring Boot','Kafka','Redis','PostgreSQL','React','Capacitor'],url:'https://limo.tolie.space',
+  {name:'UGKS Limousine',stack:['Java','Spring Boot','Kafka','Redis','PostgreSQL','React','Capacitor'],url:'https://limo.tolie.space',repo:C.github+'/ugks-limousine',
     video:'assets/work/limo.mp4',poster:'assets/work/limo.jpg',note:'assets/work/limo-note.pdf',short:'UGKS',
     sites:[{t:'Customer app',u:'https://limo-app.tolie.space'},{t:'Driver app',u:'https://limo-driver.tolie.space'},{t:'Admin demo',u:'https://limo-admin.tolie.space'},
       {t:'Android APK: customer',icon:'android',u:'https://limo-app.tolie.space/download/ugks-customer-demo.apk'},{t:'Android APK: driver',icon:'android',u:'https://limo-driver.tolie.space/download/ugks-driver-demo.apk'}],
