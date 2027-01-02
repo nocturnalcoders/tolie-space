@@ -49,7 +49,8 @@ const PROJECTS=[
     blurb_id:'Platform komunitas untuk orang Indonesia di dalam dan luar negeri: mentorship, acara, artikel, dan chapter diaspora. Dipindahkan dari AI app builder ke API saya sendiri: 93 endpoint, 35 tes, empat container di balik satu gateway.'},
   {name:'UGKS Limousine',stack:['Java','Spring Boot','Kafka','Redis','PostgreSQL','React','Capacitor'],url:'https://limo.tolie.space',
     video:'assets/work/limo.mp4',poster:'assets/work/limo.jpg',note:'assets/work/limo-note.pdf',short:'UGKS',
-    sites:[{t:'Customer app',u:'https://limo-app.tolie.space'},{t:'Driver app',u:'https://limo-driver.tolie.space'},{t:'Admin demo',u:'https://limo-admin.tolie.space'}],
+    sites:[{t:'Customer app',u:'https://limo-app.tolie.space'},{t:'Driver app',u:'https://limo-driver.tolie.space'},{t:'Admin demo',u:'https://limo-admin.tolie.space'},
+      {t:'Android APK: customer',u:'https://limo-app.tolie.space/download/ugks-customer-demo.apk'},{t:'Android APK: driver',u:'https://limo-driver.tolie.space/download/ugks-driver-demo.apk'}],
     blurb:'Booking platform for a Singapore limousine company, built for UGKS Limousine Pte Ltd in 2024 on Spring Boot services with Kafka and Redis. Rebuilt in 2027 as a working demo that follows a trip end to end: the customer books in the app, the office assigns a car, the driver runs the ride with the trip PIN, and the customer sees every step and chats with the driver. Website, customer app, driver app and admin on four services (116 endpoints); both phone apps also as signed Android APKs. Demo logins are on the login pages.',
     blurb_id:'Platform pemesanan untuk perusahaan limusin di Singapura, dibuat untuk UGKS Limousine Pte Ltd pada 2024 dengan layanan Spring Boot, Kafka, dan Redis. Dibangun ulang pada 2027 sebagai demo yang mengikuti satu perjalanan dari awal sampai akhir: pelanggan memesan di aplikasi, kantor menugaskan mobil, sopir menjalankan perjalanan dengan PIN, dan pelanggan melihat setiap langkah serta chat dengan sopir. Situs, aplikasi pelanggan, aplikasi sopir, dan admin di atas empat layanan (116 endpoint); kedua aplikasi ponsel juga tersedia sebagai APK Android bertanda tangan. Akun demo ada di halaman login.'},
   {name:'Tendangan Halilintar',stack:['Java','Spring Boot','React','football-data.org','ESPN'],url:'https://halilintar.tolie.space',
@@ -232,7 +233,7 @@ const ID={
     '← Back to the town':'← Kembali ke kota','Enter the town →':'Masuk ke kota →','Send a message':'Kirim pesan',
     'Experience':'Pengalaman','Projects':'Project','Skills':'Keahlian','Education':'Pendidikan','Off the clock':'Di luar jam kerja',
     'Visit':'Kunjungi','Source':'Kode sumber','Write-up (PDF)':'Catatan (PDF)','{name} walkthrough':'Walkthrough {name}','{name} note':'Catatan {name}',
-    'Help centre':'Pusat bantuan','Admin demo':'Demo admin','Scan page':'Halaman scan','Brand dashboard':'Dashboard brand','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
+    'Help centre':'Pusat bantuan','Admin demo':'Demo admin','Customer app':'Aplikasi customer','Driver app':'Aplikasi driver','Android APK: customer':'APK Android: customer','Android APK: driver':'APK Android: driver','Scan page':'Halaman scan','Brand dashboard':'Dashboard brand','Writing':'Tulisan','Save as PDF':'Simpan sebagai PDF','Link to this section':'Tautan ke bagian ini'
   }
 };
 /* English for the few keys that are not their own wording */
