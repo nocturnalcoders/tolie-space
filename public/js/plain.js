@@ -39,7 +39,7 @@ function build(){
   const projects=el('ul',{cls:'pv-proj'},PROJECTS.map(p=>el('li',null,[
     p.video?el('video',{src:p.video,poster:p.poster||'',controls:'',preload:'none',playsinline:'',cls:'pv-video','aria-label':s('{name} walkthrough',{name:p.name})}):null,
     el('h3',{text:p.name}),el('p',{text:loc(p,'blurb')}),tags(p.stack),
-    p.sites?el('p',{cls:'pv-sites'},p.sites.map(x=>link(s(x.t),x.u))):null,
+    p.sites?el('p',{cls:'pv-sites'},p.sites.map(x=>link(s(x.t),x.u,x.icon?'pv-ic-'+x.icon:''))):null,
     el('p',{cls:'pv-plinks'},[p.url?link(s('Visit'),p.url):null,p.repo?link(s('Source'),p.repo):null,p.note?link(s('Write-up (PDF)'),abs(p.note)):null])
   ])));
 
